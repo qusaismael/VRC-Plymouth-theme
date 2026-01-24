@@ -1,0 +1,10 @@
+[Plymouth Theme]
+Name=VRC theme
+Description=displays a retro-styled booting menu with your PC being a lil... self-aware
+Comment=created By Maddlex
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/VRC-theme
+ScriptFile=/usr/share/plymouth/themes/VRC-theme/VRC-theme.script
+
