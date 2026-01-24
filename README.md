@@ -1,5 +1,5 @@
 ## About
-A custom plymouth theme whicl looks like an old VHS monitor. Inspired by Divine Machinery aestetic
+A custom plymouth theme which looks like an old VHS monitor. Inspired by Divine Machinery aestetics.
 ### preview:
 https://github.com/user-attachments/assets/ceb7766e-fd6c-4481-8567-46f193a7ff8b
 
