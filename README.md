@@ -1,7 +1,7 @@
 ## ABOUT
 A custom plymouth theme whicl looks like an old VHS monitor. Inspired by Divine Machinery aestetic
 ### preview:
-<here will be the link>
+https://github.com/user-attachments/assets/ceb7766e-fd6c-4481-8567-46f193a7ff8b
 
 ## INSTALLATION
 The only dependency is Plymouth package itself, so when it's insatlled run these commands:
